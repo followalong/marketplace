@@ -268,7 +268,7 @@
     {
       "id": "stories-en",
       "title": "Story Coverage (English)",
-      "description": "<p>When two or more sources you follow report the same story, Home shows it once, with every source under it. Each source sits on a line from negative to positive, and loaded words in its headline are marked.</p><p>The tone is a guess by a small model that reads only the headline. Installing this downloads the model once: about 125 MB from Hugging Face, and 14 MB from Follow Along.</p><p>It runs on your device. No entry leaves it. Tone works in English only.</p><p>Model: <a href=\"https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest\">twitter-roberta-base-sentiment-latest</a> by Cardiff NLP, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, converted by Xenova.</p>",
+      "description": "<p>When two or more sources you follow report the same story, Home shows it once, with every source under it. Each source sits on a line from negative to positive, and loaded words in its headline are marked.</p><p>The tone is a guess by a small model that reads only the headline. Installing this agrees to one download of the model, which starts when the first story appears: about 125 MB from Hugging Face, and 14 MB from Follow Along.</p><p>It runs on your device. No entry leaves it. Tone works in English only.</p><p>Model: <a href=\"https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest\">twitter-roberta-base-sentiment-latest</a> by Cardiff NLP, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, converted by Xenova.</p>",
       "preview": "Shows one story with every source that covers it",
       "labels": [
         "English",

@@ -2,6 +2,15 @@
   "version": 1,
   "addons": [
     {
+      "id": "mute-words",
+      "title": "Mute Words",
+      "description": "<p>Hide entries on Home that contain words you choose. Mute Words checks titles and feed text on your device.</p><p>Turn it off to show the entries again.</p>",
+      "preview": "Hide entries on Home that match your words",
+      "labels": ["Standard"],
+      "engine": "mute-words",
+      "options": {}
+    },
+    {
       "id": "key-sentences-en",
       "title": "Key Sentences (English)",
       "description": "<p>Shows the two sentences in each entry that say the most. It picks them from the entry and does not write new ones.</p><p>It runs on your device. No entry leaves it.</p>",
